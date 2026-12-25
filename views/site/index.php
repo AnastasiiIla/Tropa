@@ -23,7 +23,7 @@ $this->title = 'Аренда электровелосипедов в Петер�
         <?= Html::a(
             'Выбрать велосипед <span>→</span>',
             ['/ride/catalog'],
-            ['class' => 'action']
+            ['class' => 'action pulse-button']
         ) ?>
     </div>
 </section>

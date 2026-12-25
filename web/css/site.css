@@ -1,3 +1,29 @@
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulseThreeSteps {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(22, 101, 52, 0.6);
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 12px rgba(22, 101, 52, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(22, 101, 52, 0);
+    }
+}
+
 :root {
     --forest: #143e30;
     --leaf: #296044;
@@ -11,6 +37,7 @@ body {
     background: var(--sand);
     color: var(--forest);
     font: 17px/1.6 Arial,sans-serif;
+    animation: fadeIn 0.6s ease-in-out;
 }
 
 a {
@@ -155,6 +182,10 @@ h3 {
     color: #152f22;
 }
 
+.pulse-button {
+    animation: pulseThreeSteps 2s infinite;
+}
+
 .benefits {
     margin: 8px 0 50px;
     padding: 0 1% 32px;
@@ -264,7 +295,6 @@ footer {
     .benefits>div {
         flex-wrap: wrap;
     }
-
 }
 
 @media(max-width:767px){
@@ -316,7 +346,6 @@ footer {
     footer .navbar-brand {
         width: 100%;
     }
-
 }
 
 .benefits p {
